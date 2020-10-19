@@ -22,3 +22,5 @@ iterate(past_iterations)
 |25|121393|632ms|
 |30|1,346,269|7,683ms|
 |31|2,178,309|12,511ms|
+# Code
+Code is available [here](https://github.com/philippevigneron/problem_solvers/blob/main/combinations.py)
