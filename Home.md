@@ -1,4 +1,5 @@
 Welcome to the problem_solvers wiki!
 # Combinations.py
-This program computes the many ways to get to a destination depending on the increments available.
-Here is a visual of all the combinations if the distance from A to B is 4, and if increments can be either 1 or 2.
+This [program](https://github.com/philippevigneron/problem_solvers/wiki/Combinations-to-get-from-A-to-B) computes the many ways to get to a destination depending on the increments available.
+# Arraysmergesort.py
+This [program](https://github.com/philippevigneron/problem_solvers/wiki/Merge-sorted-arrays) compares 2 methods of merging 2 sorted arrays.
