@@ -1,1 +1,17 @@
-This program compares 2 methods of merging 2 sorted arrays.
+This program compares 2 methods of merging 2 sorted arrays.  The first one is brute force, repeating the same process for each element of array 2.  The second one introduces a smart: after inserting an element of array 2, we will start iterating array 1 from the point of insertion (we can do this because array 1 and 2 are both sorted ascending).
+[[/mergesortedlists.png]]
+# Logic
+```
+logic here
+```
+# Results
+|N|Method|Compute time|
+|---|---|---|
+|5|1|0|
+|500|1|67ms|
+|5000|1|6606ms|
+|5|2|0|
+|500|2|1ms|
+|5000|2|15ms|
+# Code
+Code is available [here](https://github.com/philippevigneron/problem_solvers/blob/main/arraysmergesort.py)
