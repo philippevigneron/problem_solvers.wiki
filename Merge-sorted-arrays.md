@@ -5,13 +5,10 @@ This program compares 2 methods of merging 2 sorted arrays.  The first one is br
 logic here
 ```
 # Results
-|N|Method|Compute time|
-|---|---|---|
-|5|1|0|
-|500|1|67ms|
-|5000|1|6606ms|
-|5|2|0|
-|500|2|1ms|
-|5000|2|15ms|
+|Method|N=5|N=500|N=5000|N=10000|
+|---|---|---|---|
+|1|0|67ms|6606ms|29555ms|
+|2|0|1ms|15ms|38ms|
+|3|0|0|0|0|
 # Code
 Code is available [here](https://github.com/philippevigneron/problem_solvers/blob/main/arraysmergesort.py)
